@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-API Gateway sends this GET request to `book-analyzer-dev`, the Lambda Chalice created for the HTTP routes. The Lab 07 function `book-analyzer-dev-analyze_new_book` handles S3 upload events and saves book statistics to MongoDB, while the API function reads those statistics and returns an HTTP response.
+When I request /books/pg74.txt, API Gateway sends it to book-analyzer-dev. Chalice created this Lambda to look up the book’s stats in MongoDB and send them back. The Lab 07 Lambda, book-analyzer-dev-analyze_new_book, runs when a book is uploaded to S3 and saves its stats to MongoDB.
